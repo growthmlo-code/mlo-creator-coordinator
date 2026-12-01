@@ -1,0 +1,701 @@
+{
+  "id": "8hours",
+  "brand": "8HOURS",
+  "theme": {
+    "ink": "#121111",
+    "paper": "#FCFCFC",
+    "accent": "#9F86B8"
+  },
+  "brands": {
+    "main": {
+      "name": "8HOURS",
+      "title": "8HOURS",
+      "mark": "8HOURS"
+    }
+  },
+  "topVideos": [
+    {
+      "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/df5b050853f1f491f940fd9481402127.mp4",
+      "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/0e5f00604ec50acbd0ebb744356f1716.jpg",
+      "title": "8HOURS Sleep"
+    },
+    {
+      "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/1bd357db56eae58be35ca6c1218a50e0.mp4",
+      "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/b6e3022010d7aee4b817d690b93633e8.jpg",
+      "title": "8HOURS Sleep"
+    },
+    {
+      "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/3eac04e8d55a963f4c2446bda65845bf.mp4",
+      "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/132639807d9949396c808ebadeb3293c.jpg",
+      "title": "8HOURS Sleep"
+    },
+    {
+      "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/3bc02d64328f5cfb0f3692e7e0e111b8.mp4",
+      "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/f0cf05e73f3f3eccad57964c7abb703e.jpg",
+      "title": "8HOURS Sleep"
+    },
+    {
+      "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/f9e9d6edb18bb85391ddd6f1101f6d65.mp4",
+      "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/93290f426d2944f88f09572a9e5770da.jpg",
+      "title": "8HOURS Sleep"
+    },
+    {
+      "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/a49502f2b82e4229337265bdd3dffe8e.mp4",
+      "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/96eb935491c0014f8ccdc0bef2c1aff0.jpg",
+      "title": "8HOURS Sleep"
+    },
+    {
+      "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/c215966e772cb69513f0dba0a345f243.mp4",
+      "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/1b31e6702853c540661af55b373ab6ae.jpg",
+      "title": "8HOURS Cognition & Performance"
+    },
+    {
+      "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/da13a8827f4a99412bd7c8027c4176e5.mp4",
+      "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/5073bded0eb1a7dec94408b4b914a325.jpg",
+      "title": "8HOURS Cognition & Performance"
+    }
+  ],
+  "hookFrames": [
+    {
+      "src": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/0e5f00604ec50acbd0ebb744356f1716.jpg",
+      "product": "8HOURS Sleep"
+    },
+    {
+      "src": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/b6e3022010d7aee4b817d690b93633e8.jpg",
+      "product": "8HOURS Sleep"
+    },
+    {
+      "src": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/132639807d9949396c808ebadeb3293c.jpg",
+      "product": "8HOURS Sleep"
+    },
+    {
+      "src": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/f0cf05e73f3f3eccad57964c7abb703e.jpg",
+      "product": "8HOURS Sleep"
+    },
+    {
+      "src": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/93290f426d2944f88f09572a9e5770da.jpg",
+      "product": "8HOURS Sleep"
+    },
+    {
+      "src": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/96eb935491c0014f8ccdc0bef2c1aff0.jpg",
+      "product": "8HOURS Sleep"
+    },
+    {
+      "src": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/1b31e6702853c540661af55b373ab6ae.jpg",
+      "product": "8HOURS Cognition & Performance"
+    },
+    {
+      "src": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/5073bded0eb1a7dec94408b4b914a325.jpg",
+      "product": "8HOURS Cognition & Performance"
+    }
+  ],
+  "bestSellers": {
+    "en": {
+      "store": "8-hours.com",
+      "groups": [
+        {
+          "label": "The range",
+          "items": [
+            {
+              "name": "Sleep & Recovery",
+              "pre": "Nights",
+              "url": "https://www.8-hours.com/products/8hours-daily-sleep-recovery-supplement",
+              "img": "https://cdn.shopify.com/s/files/1/0783/3498/4518/files/Frame_11108.png?width=320",
+              "details": {
+                "when": "Evening · the PM core",
+                "tagline": "Sleep to perform.",
+                "summary": "A full-spectrum sleep and recovery formula. Every ingredient is there for a reason — chosen for clinical dose, form and synergy. Deeper sleep, faster recovery, a brain and body that actually feel restored by morning.",
+                "anglesTitle": "Ways in (pick one)",
+                "angles": [
+                  "The cortisol angle — winding down your stress response so your body can actually repair.",
+                  "The deep sleep angle — more slow-wave sleep, more REM, less restless waking.",
+                  "The non-dependency angle — not a sleep aid, a sleep support. It works with your body.",
+                  "The \"no melatonin\" angle — melatonin builds tolerance; we go deeper.",
+                  "The natural ingredient angle — no synthetics, no fillers, nothing you can't pronounce."
+                ],
+                "ingredientsTitle": "Six ingredients, what each one does",
+                "ingredients": [
+                  {
+                    "name": "Magnesium Bisglycinate",
+                    "dose": "800mg",
+                    "line": "Switches on the \"rest and digest\" state. Raises GABA, lowers cortisol, increases slow-wave deep sleep."
+                  },
+                  {
+                    "name": "L-Theanine",
+                    "dose": "200mg",
+                    "line": "Promotes alpha brainwaves — the meditation state. Quiets the racing mind without sedation."
+                  },
+                  {
+                    "name": "Myo-Inositol",
+                    "dose": "250mg",
+                    "line": "Works the anxiety–sleep axis via serotonin receptors. Keeps blood sugar steady so it doesn't fragment the night."
+                  },
+                  {
+                    "name": "Apigenin",
+                    "dose": "50mg",
+                    "line": "Binds GABA-A receptors — the same pathway as sleep medication, without the dependency. Anti-inflammatory."
+                  },
+                  {
+                    "name": "Tart Cherry Extract",
+                    "dose": "400mg",
+                    "line": "Natural melatonin precursors plus anthocyanins that reduce exercise-induced inflammation overnight."
+                  },
+                  {
+                    "name": "BioPerine®",
+                    "dose": "15mg",
+                    "line": "Raises absorption of everything else in the formula by up to 30%."
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Cognition & Performance",
+              "pre": "Mornings",
+              "url": "https://www.8-hours.com/products/cognition-and-performance",
+              "img": "https://cdn.shopify.com/s/files/1/0783/3498/4518/files/cp-sachet-nobg.png?width=320",
+              "details": {
+                "when": "Morning · the AM core",
+                "tagline": "Your morning fuel — energy, performance, focus.",
+                "summary": "A morning performance drink — creatine, electrolytes and cellular support, no stimulants. Built for the reality that most people are chronically underslept, and their brain and body pay for it. Rise replenishes what sleep debt depletes.",
+                "anglesTitle": "Ways in (pick one)",
+                "angles": [
+                  "The sleep deprivation angle — most people are underslept and don't know what they're missing.",
+                  "The stimulant-free angle — real energy, no crash, no dependency.",
+                  "The brain angle — creatine isn't just for muscles, it's the cognitive edge.",
+                  "The daily ritual angle — it works cumulatively, better the longer you take it.",
+                  "The \"morning defence\" angle — you slept badly; here's how you defend your day."
+                ],
+                "ingredientsTitle": "Seven ingredients, what each one does",
+                "ingredients": [
+                  {
+                    "name": "Creapure® Creatine",
+                    "dose": "5g",
+                    "line": "Replenishes ATP in muscle and brain. Offsets the cognitive decline caused by poor sleep. Works cumulatively."
+                  },
+                  {
+                    "name": "Betaine",
+                    "dose": "1g",
+                    "line": "Drives water into cells and supports methylation — DNA repair, neurotransmitter synthesis, gene expression."
+                  },
+                  {
+                    "name": "L-Carnitine",
+                    "dose": "500mg",
+                    "line": "Shuttles fatty acids into the mitochondria to be burned for energy. Less soreness, less mental fatigue."
+                  },
+                  {
+                    "name": "Taurine",
+                    "dose": "1g",
+                    "line": "Antioxidant and anti-inflammatory. Supports heart function and electrolyte balance inside the cell."
+                  },
+                  {
+                    "name": "Electrolyte Complex",
+                    "dose": "Full spectrum",
+                    "line": "Moderate sodium, high potassium and magnesium, Aquamin® calcium from red algae. Gets water inside the cell."
+                  },
+                  {
+                    "name": "Vitamin B5",
+                    "dose": "5mg",
+                    "line": "Required to make the controlled morning cortisol that makes you sharp. Cofactor for turning food into ATP."
+                  },
+                  {
+                    "name": "Selenium",
+                    "dose": "50µg",
+                    "line": "Produces glutathione and converts inactive T4 into active T3 — thyroid, metabolism, energy."
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "icps": {
+    "en": {
+      "note": "Elite-grade product, built for anyone performance-minded. Film for the High Performer — and never alienate the rest.",
+      "items": [
+        {
+          "name": "The High Performer",
+          "tag": "Primary — film for this person",
+          "blurb": "28–42, demanding career and trains 4–6x/week. Tracks HRV on an Oura or WHOOP. No sleep disorder — a sleep performance gap. Wants what actually works.",
+          "details": {
+            "role": "Primary ICP",
+            "who": "The ambitious professional who refuses to leave potential on the table — founder, exec, finance, law, medicine — who also trains seriously. They've cracked everything except sleep, and it bothers them. Not a sleep disorder: a sleep performance gap.",
+            "factsTitle": "Quick read",
+            "facts": [
+              "28–42, urban, €75K–€250K+ household — premium is a quality signal, not a barrier",
+              "Trains 4–6x/week, non-negotiable. Tracks HRV on Oura or WHOOP",
+              "Already stacks AG1, Momentous, Thorne; trusts Oura, WHOOP, Eight Sleep",
+              "Follows Huberman, Attia, Galpin, Rhonda Patrick, Chris Williamson"
+            ],
+            "problemTitle": "Their sleep problem",
+            "problem": [
+              "Wakes at 2–3AM — cortisol spike, stress response",
+              "Not recovered despite 7–8 hours",
+              "Quality swings with travel, stress and late training",
+              "HRV and recovery scores plateau despite good habits"
+            ],
+            "reachTitle": "How to reach them",
+            "reach": [
+              "Science that doesn't dumb down — they'll watch a real ingredient explainer",
+              "Credible voices beat follower counts (a PT or doctor who gets it)",
+              "Sell the system, not the product — they think in protocols",
+              "Never: sleepy-girl-with-tea imagery, \"sleep better tonight\", pharmacy look"
+            ],
+            "refTitle": "Reference ads for this avatar",
+            "refAds": [
+              {
+                "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/80918652c5b45844e6d6e5dd639fac35.jpg",
+                "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/277121ed2dc6097108a81add27a39d15.mp4",
+                "label": "The expert's night routine"
+              },
+              {
+                "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/f0cf05e73f3f3eccad57964c7abb703e.jpg",
+                "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/3bc02d64328f5cfb0f3692e7e0e111b8.mp4",
+                "label": "The science explainer"
+              }
+            ]
+          }
+        },
+        {
+          "name": "The Biohacker",
+          "tag": "Secondary — the credibility anchor",
+          "blurb": "30–50, obsessive self-tracker who reads the studies, not the marketing. Small but vocal — drives word-of-mouth. If it's good enough for them, it's credible.",
+          "details": {
+            "role": "Secondary ICP · adjacent",
+            "who": "The obsessive self-tracker who reads Examine.com and knows what glycine and DSIP are. A smaller market, but vocal — they drive credibility and word-of-mouth. Served by the same product plus deeper science.",
+            "factsTitle": "Quick read",
+            "facts": [
+              "30–50, tracks everything",
+              "Reads the studies, not the marketing",
+              "Trust anchor: \"if it's good enough for someone tracking everything, it's credible\""
+            ],
+            "problemTitle": "What they want",
+            "problem": [
+              "Mechanisms and doses, not vibes",
+              "Proof the formula is clinically relevant",
+              "Depth they can share to look smart"
+            ],
+            "reachTitle": "How to reach them",
+            "reach": [
+              "Go deep on 1–3 ingredients — form, dose, why it works",
+              "Name the actives (magnesium bisglycinate, L-theanine, apigenin)",
+              "Evidence framing, zero hype"
+            ],
+            "refTitle": "Reference ads for this avatar",
+            "refAds": [
+              {
+                "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/f0cf05e73f3f3eccad57964c7abb703e.jpg",
+                "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/3bc02d64328f5cfb0f3692e7e0e111b8.mp4",
+                "label": "The science explainer"
+              },
+              {
+                "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/0e5f00604ec50acbd0ebb744356f1716.jpg",
+                "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/df5b050853f1f491f940fd9481402127.mp4",
+                "label": "The sleep cocktail"
+              }
+            ]
+          }
+        },
+        {
+          "name": "The Situation-Driven Seeker",
+          "tag": "Secondary — the gateway in",
+          "blurb": "Perimenopause, new parents, burnout, shift workers. Higher urgency, the way in. Women 40–55 are the most loyal once they convert.",
+          "details": {
+            "role": "Secondary ICP · adjacent",
+            "who": "Triggered by a life situation — perimenopause, a new baby, burnout recovery, shift work. Higher urgency and a larger pool, but the gateway into the brand, not the core. Women 40–55 are the most sensitive to quality and the most loyal once converted.",
+            "factsTitle": "Quick read",
+            "facts": [
+              "Triggered by a specific life situation, not biohacking",
+              "Higher urgency — they need it to work now",
+              "Women 40–55: a small share of buyers, but the highest loyalty once converted"
+            ],
+            "problemTitle": "Their sleep problem",
+            "problem": [
+              "Can't switch off, or wakes through the night",
+              "Running on empty — no recovery, foggy mornings",
+              "Tried melatonin or cheap magnesium; nothing stuck"
+            ],
+            "reachTitle": "How to reach them",
+            "reach": [
+              "Lead with the relatable moment, not the science",
+              "Warm and honest — a real person, their real routine",
+              "Keep it human — never alienate them, don't over-target"
+            ],
+            "refTitle": "Reference ads for this avatar",
+            "refAds": [
+              {
+                "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/382d6151d903c98689405d013f095afd.jpg",
+                "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/fbcd2ad724a9d1cb45d730c5b5bb5d5a.mp4",
+                "label": "Sleeping vs recovering"
+              },
+              {
+                "poster": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/daa4f9fa1db1b711a7a4aaade3337924.jpg",
+                "url": "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/0b776984487c1456280faaec34017c00.mp4",
+                "label": "Mornings without the crash"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "viral": {
+    "en": {
+      "note": "Bigger swings — trend- and format-led ideas built to stop the scroll. Take one and make it your own.",
+      "items": [
+        {
+          "tag": "Ranking",
+          "name": "Sleep supplements, ranked",
+          "hook": "Every sleep supplement, ranked worst to best.",
+          "shoot": "Tier-list on screen. Melatonin and cheap magnesium near the bottom, build up to 8HOURS at the top — and say why (the form, the cortisol, the full stack).",
+          "why": "Rankings are bingeable and spark debate in the comments."
+        },
+        {
+          "tag": "Controversy",
+          "name": "\"Electrolytes are a scam\"",
+          "hook": "Electrolytes are a scam.",
+          "shoot": "Open against your own interest, then earn the turn: generic ones are rebranded salt — you need potassium, magnesium and the full stack (creatine, betaine, taurine). Resolve it honestly in the same video.",
+          "why": "You say what the viewer was already thinking, so they stay for the turn."
+        },
+        {
+          "tag": "Transformation",
+          "name": "Day 1 vs Day 30",
+          "hook": "Day 1 vs day 30 of actually fixing my sleep.",
+          "shoot": "Overlay the change — HRV, deep sleep %, calmer, more energy. Use real wearable data (Oura / WHOOP / Apple Watch) wherever you can.",
+          "why": "Visible transformation plus real data = proof and curiosity to the last second."
+        },
+        {
+          "tag": "Pain-point",
+          "name": "The 3AM wake-up",
+          "hook": "This is why you keep waking up at 3AM — and no, it's not just stress.",
+          "shoot": "Name the cortisol spike, then the fix. Faceless with text + b-roll, or straight to camera.",
+          "why": "A hyper-specific problem the audience lives — impossible to scroll past if it's you."
+        },
+        {
+          "tag": "Trend · POV",
+          "name": "The sleepmaxxing routine",
+          "hook": "The one thing in my night routine I never skip.",
+          "shoot": "Aesthetic, calm, premium. Phone in another room, two capsules, lights down. Lean into the sleepmaxxing trend.",
+          "why": "Routine content + a trending term + an aspirational identity people want to copy."
+        },
+        {
+          "tag": "Authority",
+          "name": "\"As a nutritionist…\"",
+          "hook": "As a nutritionist, this is the one sleep supplement I actually recommend.",
+          "shoot": "Credential-led, explain the logic (magnesium bisglycinate vs cheap oxide), zero hype. Works for PTs, physios, nutritionists, neuro.",
+          "why": "For this audience, credentials beat follower counts — authority plus education converts."
+        }
+      ]
+    }
+  },
+  "langs": {
+    "en": {
+      "name": "English",
+      "ui": {
+        "soundOn": "Sound on",
+        "soundOff": "Sound off",
+        "open": "Open example"
+      },
+      "hero": {
+        "kicker": "Creator Brief",
+        "title": "{brandTitle}",
+        "tagline": "What's working right now, and how to film your next one."
+      },
+      "vibe": {
+        "title": "Vibe & Style",
+        "items": [
+          {
+            "title": "Natural, calm pace",
+            "body": "Not too fast, not too slow. The viewer has time to follow."
+          },
+          {
+            "title": "Starts with a real moment",
+            "body": "The first shot holds for about 4 seconds: like a friend just picked up their phone."
+          },
+          {
+            "title": "The same calm setting",
+            "body": "Through the whole video: the bedroom at night, your morning routine, the kitchen — wherever you actually take it."
+          },
+          {
+            "title": "Looks organic, not produced",
+            "body": "No \"incredible results\", no \"you need this\", no \"buy now\" energy."
+          },
+          {
+            "title": "Easy to watch",
+            "body": "So it doesn't feel like an ad: you just want to know how it ends."
+          },
+          {
+            "title": "Follows the person",
+            "body": "No rush. The viewer stays with you."
+          }
+        ]
+      },
+      "frames": {
+        "title": "Example shots",
+        "note": "Real videos from our ads that are working right now. Look at the framing and the style.",
+        "swipe": "Swipe for more →"
+      },
+      "bestsellers": {
+        "title": "What's selling well now",
+        "note": "Two products are carrying the account. Build your video around one of them."
+      },
+      "icps": {
+        "title": "Who you're filming for",
+        "note": "Tap an avatar for the full profile and reference ads."
+      },
+      "viral": {
+        "title": "Viral concepts to try",
+        "note": "Pick one, make it yours, and swing for it."
+      },
+      "themes": {
+        "title": "Themes that sell right now",
+        "note": "From the ads working right now. Pick one and film it your way.",
+        "labels": {
+          "setting": "Where and when",
+          "format": "How you tell it",
+          "hooks": "How to start"
+        },
+        "items": [
+          {
+            "title": "Performance & recovery",
+            "setting": "Talking to camera, somewhere that shows your world — training, outdoors, at home.",
+            "format": "Who you are → the recovery problem you had → what changed when you took it → how you feel now.",
+            "hooks": [
+              "It's quite incredible what this actually does for me.",
+              "Performance is impossible without recovery — this is how I fixed mine."
+            ],
+            "frames": [
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/e3904be803b4559758377e502527e656.jpg"
+            ]
+          },
+          {
+            "title": "The expert's night routine",
+            "setting": "Your real night routine, talking to camera, lights down.",
+            "format": "\"The one thing I never skip\" → why you're picky about what you take → two capsules, phone away → how your mornings feel a few weeks in.",
+            "hooks": [
+              "This is the one thing in my night routine I never skip.",
+              "I'm fussy about my supplements — this is the one that's actually dosed right."
+            ],
+            "frames": [
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/80918652c5b45844e6d6e5dd639fac35.jpg"
+            ]
+          },
+          {
+            "title": "Sleeping vs recovering",
+            "setting": "Faceless: text on screen over b-roll of the bottle and your evening.",
+            "format": "Open on the problem — you sleep but you don't recover → the deep-sleep gap → what's inside → wake up recovered, not just rested.",
+            "hooks": [
+              "You're sleeping — but you're not recovering.",
+              "This isn't a sleeping pill — but people sleep through the night like they haven't in years."
+            ],
+            "frames": [
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/382d6151d903c98689405d013f095afd.jpg",
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/b9fc59bc96ac03792e78b2a6fbd9b5f8.jpg"
+            ]
+          },
+          {
+            "title": "Mornings without the crash",
+            "setting": "Your morning — kitchen, getting ready. Faceless or to camera.",
+            "format": "The pre-coffee struggle → Rise first thing → clearer, sharper mornings without the stimulant crash.",
+            "hooks": [
+              "I was the person who couldn't function before the second coffee.",
+              "This isn't coffee or a pre-workout — it's what my mornings were missing."
+            ],
+            "frames": [
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/daa4f9fa1db1b711a7a4aaade3337924.jpg"
+            ]
+          },
+          {
+            "title": "The sleep cocktail",
+            "setting": "Talking to camera or voiceover over the bottle — kitchen, desk, wherever you explain things.",
+            "format": "One formula instead of ten supplements → name the actives (magnesium bisglycinate, L-theanine, apigenin, tart cherry) → why one science-backed formula beats a single ingredient.",
+            "hooks": [
+              "This isn't a sleeping pill like melatonin.",
+              "No ten supplements, no complicated protocols — just one formula that works."
+            ],
+            "frames": [
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/0e5f00604ec50acbd0ebb744356f1716.jpg",
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/132639807d9949396c808ebadeb3293c.jpg"
+            ]
+          },
+          {
+            "title": "The science explainer",
+            "setting": "Faceless or to camera, explainer style — support it with text/graphics on screen.",
+            "format": "Why most magnesium doesn't work (the form) → bisglycinate vs cheap oxide → why you pair it with L-theanine, apigenin and tart cherry → it's the full system, not one ingredient.",
+            "hooks": [
+              "Most people take magnesium for sleep and never feel a difference.",
+              "The reason your magnesium isn't working is the form."
+            ],
+            "frames": [
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/f0cf05e73f3f3eccad57964c7abb703e.jpg"
+            ]
+          },
+          {
+            "title": "Cortisol & sleepmaxxing",
+            "setting": "Greenscreen reacting to an article or post, or to camera — the trending sleepmaxxing angle.",
+            "format": "Cortisol is why you can't wind down at night → sleepmaxxing done right → the formula that calms tension and helps you actually recover.",
+            "hooks": [
+              "Cortisol is the real reason you can't wind down at night.",
+              "I've been sleepmaxxing for weeks — here's what actually moved the needle."
+            ],
+            "frames": [
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/4ffc7e1efb6387ce9e60c3908d806bb2.jpg"
+            ]
+          },
+          {
+            "title": "The missing piece (not a replacement)",
+            "setting": "To camera or voiceover — wherever you'd bust a myth. The \"I was doing it wrong\" confession.",
+            "format": "Name what they already take (magnesium / melatonin / protein) → why it leaves something on the table → position 8HOURS as the missing piece, never a replacement.",
+            "hooks": [
+              "I was taking magnesium for months and still not sleeping well — turns out I was taking the wrong form.",
+              "Melatonin knocks you out. That's not the same as recovering.",
+              "You don't need more protein. You need better sleep."
+            ],
+            "frames": [
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/132639807d9949396c808ebadeb3293c.jpg"
+            ]
+          },
+          {
+            "title": "Your coffee is spiking your cortisol",
+            "setting": "Your morning — kitchen, pre-coffee. To camera or faceless.",
+            "format": "Coffee on already-high morning cortisol → more anxiety, harder crash, more reliance on the next cup → Rise first gives your body what it needs to handle the spike. It doesn't replace coffee.",
+            "hooks": [
+              "Your first coffee is spiking your cortisol before your day even starts.",
+              "You're not tired — you're dehydrated and over-stimulated."
+            ],
+            "frames": [
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/daa4f9fa1db1b711a7a4aaade3337924.jpg"
+            ]
+          }
+        ]
+      },
+      "claims": {
+        "title": "What you can say",
+        "intro": "Pick 1–2 points that fit your hook and say them in your own words.",
+        "sayTitle": "You can say",
+        "items": [
+          "Clinically dosed ingredients: Magnesium Bisglycinate, L-Theanine, Apigenin, Tart Cherry, BioPerine",
+          "No melatonin, no grogginess, no dependency",
+          "Helps you fall asleep faster and sleep through the night",
+          "Lab-tested and NZVT tested — safe for athletes",
+          "Wake up recovered, not just rested",
+          "30-day guarantee",
+          "Rise is a daily morning supplement — no stimulants, no crash"
+        ],
+        "neverTitle": "Never say",
+        "never": [
+          "Anything that says it cures or treats insomnia, anxiety, or any medical condition",
+          "Calling it a sleeping pill",
+          "\"Clinically proven to cure…\" or other medical claims",
+          "Guaranteed or overnight-miracle results"
+        ]
+      },
+      "principles": {
+        "title": "5 content principles",
+        "items": [
+          {
+            "title": "Real places: authenticity > perfection",
+            "body": "Real places only. Where you actually take it — the bedroom at night, your morning routine. Authenticity builds trust."
+          },
+          {
+            "title": "You tell the story",
+            "body": "The supplement is part of an everyday story. The viewer sees exactly when and why they'd use it themselves. No selling: just a moment they recognise from their own life."
+          },
+          {
+            "title": "Low barrier",
+            "body": "Every format has a setting you recognise instantly. Within 1–2 seconds the viewer knows what kind of video this is: no explaining, no patience needed."
+          },
+          {
+            "title": "Feeling before information",
+            "body": "Start with the moment, not the product. Show the problem — waking up tired, never really recovering — and give viewers a reason to care. The product becomes the obvious answer."
+          },
+          {
+            "title": "A built-in reason to keep watching",
+            "list": [
+              "Night routine = a familiar ritual.",
+              "My honest results = a verdict is coming.",
+              "What's actually in it = curiosity."
+            ],
+            "body": "Every format has a mechanism that creates momentum without forcing it. We just want to know what happens next."
+          }
+        ]
+      },
+      "hooks": {
+        "title": "Hooks — how to start",
+        "framesTitle": "How our best-performing ads open",
+        "framesNote": "Real first frames from ads running right now.",
+        "familiesTitle": "Hook families that hold attention",
+        "familiesNote": "The structures behind the best openers. Pick one and fill it with your own story.",
+        "families": [
+          {
+            "name": "Listicle",
+            "line": "\"Here's 5 things that…\" / \"5 ingredients that genuinely improved my sleep (and why…)\""
+          },
+          {
+            "name": "Curiosity / pain-point gap",
+            "line": "\"This is why you keep waking up at 3AM. And no, it's not just stress.\""
+          },
+          {
+            "name": "Day 1 vs Day 30",
+            "line": "Quick overlay of the change — better sleep, calmer, more energy. Ideally with tracker scores on screen."
+          },
+          {
+            "name": "Ranking",
+            "line": "\"Every sleep supplement, ranked worst to best.\" (melatonin near the bottom)"
+          },
+          {
+            "name": "Authority",
+            "line": "\"As a nutritionist…\" / \"As a neuroscientist…\" / \"As a physio…\""
+          },
+          {
+            "name": "Personal storyline",
+            "line": "\"As a young parent…\" / \"As a lawyer…\" / \"Marathons, Hyrox, Ironman — the real unlock wasn't the training.\""
+          },
+          {
+            "name": "Controversy — earn the turn",
+            "line": "\"Electrolytes are a scam.\" Then explain why the generic ones are, not electrolytes as a concept. Only works if you resolve it honestly in the same video."
+          }
+        ],
+        "linesTitle": "Lines you can open with",
+        "lines": [
+          "It's quite incredible what this actually does for me.",
+          "This is the one thing in my night routine I never skip.",
+          "You're sleeping — but you're not recovering.",
+          "I used to think I was just a bad sleeper. Turns out I was missing the right support.",
+          "This isn't a sleeping pill — but people fall asleep faster and sleep through the night like they haven't in years.",
+          "I was the person who couldn't function before the second coffee."
+        ]
+      },
+      "checklist": {
+        "title": "Checklist",
+        "doTitle": "Do",
+        "dontTitle": "Don't",
+        "dos": [
+          "Text visible in the first second, with the hook fully readable",
+          "Natural pace: not too fast, not too slow",
+          "First 4 seconds: one shot, no cuts",
+          "Get the product on screen within the first 10 seconds — even briefly",
+          "Familiar, natural places: the bedroom at night, your morning routine, the kitchen",
+          "Well-lit, clean frame",
+          "No sales talk: no \"you need this\", no \"buy now\"",
+          "Easy to watch: feels like a story, not an ad",
+          "Starts with a moment — waking up tired, your routine — not the product"
+        ],
+        "donts": [
+          "Staged or tidied-up setting",
+          "Opens with a product promise",
+          "Other brand logos in frame — especially other supplements",
+          "Sales talk or urgency triggers",
+          "Scripted or produced feel",
+          "Any medical or \"cure\" claim",
+          "Format unclear in the first 2 seconds"
+        ]
+      },
+      "footer": {
+        "title": "Your turn",
+        "note": "Pick a theme and film it your way."
+      }
+    }
+  }
+}
