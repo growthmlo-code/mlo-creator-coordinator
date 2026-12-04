@@ -412,6 +412,20 @@
     <div class="hint" id="hint" aria-hidden="true"><span></span></div>
   </section>
 
+  <!-- quick reference: hooks, USPs, angles at a glance -->
+  <section class="slide white" id="s-quick" data-theme="light">
+    <div class="wrap">
+      <p class="eyebrow reveal"></p>
+      <h2 class="reveal" id="quickTitle"></h2>
+      <p class="sub reveal" id="quickNote"></p>
+      <div class="cards">
+        <div class="list ok reveal"><h3 id="quickHooksTitle"></h3><ul id="quickHooks"></ul></div>
+        <div class="list ok reveal"><h3 id="quickUspsTitle"></h3><ul id="quickUsps"></ul></div>
+        <div class="list ok reveal"><h3 id="quickAnglesTitle"></h3><ul id="quickAngles"></ul></div>
+      </div>
+    </div>
+  </section>
+
   <!-- vibe & style -->
   <section class="slide white" id="s-vibe" data-theme="light">
     <div class="wrap">
@@ -922,6 +936,21 @@
       }).join('');
     } else { $('viralList').innerHTML = ''; }
 
+    /* quick reference: hooks, USPs, angles at a glance */
+    var QL = L.quickref || {};
+    if (show('s-quick', !!(QL.title && ((QL.hooks || []).length || (QL.usps || []).length || (QL.angles || []).length)))) {
+      $('quickTitle').textContent = T(QL.title);
+      $('quickNote').textContent = T(QL.note);
+      $('quickNote').classList.toggle('hidden', !QL.note);
+      $('quickHooksTitle').textContent = T(QL.hooksTitle);
+      $('quickUspsTitle').textContent = T(QL.uspsTitle);
+      $('quickAnglesTitle').textContent = T(QL.anglesTitle);
+      var qli = function (s) { return '<li><span class="ic">' + ICON_OK + '</span><span>' + esc(T(s)) + '</span></li>'; };
+      $('quickHooks').innerHTML = (QL.hooks || []).map(qli).join('');
+      $('quickUsps').innerHTML = (QL.usps || []).map(qli).join('');
+      $('quickAngles').innerHTML = (QL.angles || []).map(qli).join('');
+    }
+
     /* what you can say / never say */
     var CL = L.claims || {};
     var say = CL.items || [], never = CL.never || [];
@@ -1020,6 +1049,7 @@
 
     /* hero index + section numbers come from the sections that are actually visible */
     var sections = [
+      ['s-quick', QL.title],
       ['s-vibe', L.vibe && L.vibe.title], ['s-frames', F.title], ['s-best', SB.title],
       ['s-icp', ICPL.title], ['s-themes', L.themes && L.themes.title], ['s-viral', VCL.title],
       ['s-claims', CL.title],

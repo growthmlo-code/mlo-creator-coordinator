@@ -300,13 +300,13 @@
         {
           "name": "The Situation-Driven Seeker",
           "tag": "Secondary — the gateway in",
-          "blurb": "Perimenopause, new parents, burnout, shift workers. Higher urgency, the way in. Women 40–55 are the most loyal once they convert.",
+          "blurb": "Perimenopause, new parents, burnout, shift workers, 9-5ers burnt out by back-to-back meetings. Higher urgency, the way in. Women 40–55 are the most loyal once they convert.",
           "details": {
             "role": "Secondary ICP · adjacent",
             "who": "Triggered by a life situation — perimenopause, a new baby, burnout recovery, shift work. Higher urgency and a larger pool, but the gateway into the brand, not the core. Women 40–55 are the most sensitive to quality and the most loyal once converted.",
             "factsTitle": "Quick read",
             "facts": [
-              "Triggered by a specific life situation, not biohacking",
+              "Triggered by a specific life situation, not biohacking — including the 9-5 grind, not just a crisis",
               "Higher urgency — they need it to work now",
               "Women 40–55: a small share of buyers, but the highest loyalty once converted"
             ],
@@ -617,7 +617,7 @@
           "Lab-tested and NZVT tested — safe for athletes",
           "Wake up recovered, not just rested",
           "30-day guarantee",
-          "Rise is a daily morning supplement — no stimulants, no crash"
+          "Cognition & Performance is a daily morning supplement — no stimulants, no crash"
         ],
         "neverTitle": "Never say",
         "never": [
@@ -732,6 +732,30 @@
       "footer": {
         "title": "Your turn",
         "note": "Pick a theme and film it your way."
+      },
+      "quickref": {
+        "title": "Before you film: the fast version",
+        "note": "Everything below is already in the full brief — this is just the shortcut if you're short on prep time.",
+        "hooksTitle": "Hooks that are working",
+        "hooks": [
+          "It's quite incredible what this actually does for me.",
+          "This is the one thing in my night routine I never skip.",
+          "You're sleeping — but you're not recovering."
+        ],
+        "uspsTitle": "What you can say",
+        "usps": [
+          "Clinically dosed ingredients: Magnesium Bisglycinate, L-Theanine, Apigenin, Tart Cherry, BioPerine",
+          "No melatonin, no grogginess, no dependency",
+          "Helps you fall asleep faster and sleep through the night",
+          "Lab-tested and NZVT tested — safe for athletes"
+        ],
+        "anglesTitle": "Who's buying right now",
+        "angles": [
+          "High performers pushing through on little sleep",
+          "9-5 workers burnt out by back-to-back meetings",
+          "New parents, burnout, shift work",
+          "Biohackers who already track everything"
+        ]
       }
     }
   },
