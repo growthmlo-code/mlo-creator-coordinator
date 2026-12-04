@@ -701,7 +701,8 @@
           "I used to think I was just a bad sleeper. Turns out I was missing the right support.",
           "This isn't a sleeping pill — but people fall asleep faster and sleep through the night like they haven't in years.",
           "I was the person who couldn't function before the second coffee."
-        ]
+        ],
+        "faceless": "How other brands are doing New Year New Me right now"
       },
       "checklist": {
         "title": "Checklist",
@@ -733,5 +734,22 @@
         "note": "Pick a theme and film it your way."
       }
     }
+  },
+  "examples": {
+    "faceless": [
+      {
+        "url": "https://cdn.tryatria.com/adfiles/m1830751267939757_3tkw-7Gticw.mp4",
+        "title": "Blume — \"The new year isn't about restriction, it's about resetting\""
+      },
+      {
+        "url": "https://cdn.tryatria.com/adfiles/m1145593721699258_L8LzY1nCAC0.mp4",
+        "title": "AG1 Pro — creator UGC, same Trybe model as us"
+      },
+      {
+        "url": "https://cdn.tryatria.com/adfiles/m2367934626968993_Ho6RT9XZUPI.mp4",
+        "title": "Yumi — \"Skip the January reset entirely\" (ran last January, same playbook)"
+      }
+    ],
+    "spoken": []
   }
 }
