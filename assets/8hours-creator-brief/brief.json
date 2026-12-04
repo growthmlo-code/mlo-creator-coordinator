@@ -458,6 +458,42 @@
         },
         "items": [
           {
+            "title": "Skip the New Year New Me",
+            "setting": "Talking to camera, your actual night routine, lights down — same vibe as any night-routine video, just said straight.",
+            "format": "Open by naming the cliche everyone posts in January (\"new year, new me\") and reject it → you are not starting over, you are fixing the one thing that was actually broken → the ritual before bed → how your mornings feel different a few weeks in.",
+            "hooks": [
+              "New Year, new me? No — same me, one new thing before bed.",
+              "I'm not doing a January reset. I fixed the one thing that was actually broken: my sleep."
+            ],
+            "frames": [
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/b6e3022010d7aee4b817d690b93633e8.jpg"
+            ]
+          },
+          {
+            "title": "The resolution that isn't a resolution",
+            "setting": "Your real morning — kitchen, desk, getting ready. Faceless or to camera.",
+            "format": "Call out the typical Jan 1 overhaul (new gym, new diet, cutting everything) that never sticks past week two → contrast with the one small thing you actually changed → Cognition & Performance before coffee → how mornings feel a few weeks in, no extremes.",
+            "hooks": [
+              "Every January I promise a whole new routine. This year I only changed one thing.",
+              "No new gym, no detox — just the one morning habit that actually stuck."
+            ],
+            "frames": [
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/96eb935491c0014f8ccdc0bef2c1aff0.jpg"
+            ]
+          },
+          {
+            "title": "The real reset: your sleep, not your identity",
+            "setting": "Faceless or to camera, with real wearable data on screen (Oura / WHOOP / Apple Watch) — not a dramatic before/after, just the numbers.",
+            "format": "Everyone is chasing a \"new me\" in January → show what actually changed week by week using your own deep sleep / HRV data over 30 nights → position it as a recovery reset, not an identity overhaul.",
+            "hooks": [
+              "Forget the \"new year, new me.\" Here's what 30 nights of an actual sleep reset looks like.",
+              "My New Year's resolution wasn't a goal. It was fixing my sleep first."
+            ],
+            "frames": [
+              "https://cdn.tryatria.com/analytics/2974be40b9764b00bcd0c5c75878e4f7/ab358a4cd045412e7e3df117f9c8f2f1.jpg"
+            ]
+          },
+          {
             "title": "Performance & recovery",
             "setting": "Talking to camera, somewhere that shows your world — training, outdoors, at home.",
             "format": "Who you are → the recovery problem you had → what changed when you took it → how you feel now.",
