@@ -207,6 +207,37 @@
               }
             }
           ]
+        },
+        {
+          "label": "Winter bundles",
+          "items": [
+            {
+              "name": "Winter Bundle",
+              "pre": "Bundle",
+              "details": {
+                "summary": "Three 8hours staples grouped together for winter: Omega-3, Vitamin D3/K2 and Magnesium Bisglycinate. These ship as three separate products — there is no single bundle SKU or combined packaging.",
+                "anglesTitle": "Filming ideas",
+                "angles": [
+                  "Unboxing — open all three products one by one, showing each bottle/pouch clearly on its own.",
+                  "Routine shot — the three products together as part of a daily routine moment.",
+                  "Product lineup — all three laid out side by side, clean and simple."
+                ]
+              }
+            },
+            {
+              "name": "Winter Bundle Plus",
+              "pre": "Bundle",
+              "details": {
+                "summary": "The same three products as the Winter Bundle — Omega-3, Vitamin D3/K2 and Magnesium Bisglycinate — plus Zinc Bisglycinate and Creatine. Five products in total, each shipped separately — there is no single bundle SKU or combined packaging.",
+                "anglesTitle": "Filming ideas",
+                "angles": [
+                  "Unboxing — open all five products one by one, showing each bottle/pouch clearly on its own.",
+                  "Routine shot — the five products together as part of a daily routine moment.",
+                  "Product lineup — all five laid out side by side, clean and simple."
+                ]
+              }
+            }
+          ]
         }
       ]
     }
@@ -439,7 +470,7 @@
       },
       "bestsellers": {
         "title": "What's selling well now",
-        "note": "Two products are carrying the account. Build your video around one of them."
+        "note": "Four options right now: two single products, and two bundles that group them for winter. Build your video around one of them."
       },
       "icps": {
         "title": "Who you're filming for",
